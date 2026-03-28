@@ -1,0 +1,24 @@
+2026-03-27 23:46:29,740 [INFO] Job started
+2026-03-27 23:46:29,740 [INFO] Loading config from config.yaml
+2026-03-27 23:46:29,741 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-27 23:46:29,742 [INFO] Loading dataset from data.csv
+2026-03-27 23:46:29,753 [INFO] Metrics written to metrics.json
+2026-03-27 23:46:29,753 [ERROR] Job failed: Missing required column: close
+2026-03-27 23:50:39,141 [INFO] Job started
+2026-03-27 23:50:39,141 [INFO] Loading config from config.yaml
+2026-03-27 23:50:39,142 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-27 23:50:39,142 [INFO] Loading dataset from data.csv
+2026-03-27 23:50:39,151 [INFO] Metrics written to metrics.json
+2026-03-27 23:50:39,152 [ERROR] Job failed: Missing required column: close
+2026-03-27 23:56:38,694 [INFO] Job started
+2026-03-27 23:56:38,694 [INFO] Loading config from config.yaml
+2026-03-27 23:56:38,695 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-27 23:56:38,695 [INFO] Loading dataset from data.csv
+2026-03-27 23:56:38,708 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-27 23:56:38,708 [INFO] Computing rolling mean with window=5
+2026-03-27 23:56:38,710 [INFO] Rolling mean computed — first 4 rows will have NaN values and are excluded from signal
+2026-03-27 23:56:38,710 [INFO] Generating binary signals
+2026-03-27 23:56:38,711 [INFO] Signal generation complete
+2026-03-27 23:56:38,713 [INFO] Metrics computed — rows_processed=9996, signal_rate=0.4991, latency_ms=16.551971435546875
+2026-03-27 23:56:38,714 [INFO] Metrics written to metrics.json
+2026-03-27 23:56:38,714 [INFO] Job completed successfully
